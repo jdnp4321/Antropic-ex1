@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(ant --version)",
+      "Bash(npx ant:*)",
+      "Bash(npm list:*)",
+      "Bash(node -e \"require\\('@anthropic-ai/sdk'\\); console.log\\('installed OK'\\)\")",
+      "Bash(npm run:*)"
+    ]
+  }
+}
